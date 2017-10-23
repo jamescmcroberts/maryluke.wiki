@@ -134,5 +134,6 @@ Example:
 - Check "Commit directly to the master branch"
 - Click "Commit changes"
 
-All Set!
+All Set! The changes will be made live on your site in less than a minute, so just refresh the page and it will be reflected shortly. See my example at http://maryluke.com/example.html. If you want to practice, make changes to the /example.html file instead of the index.html file
+
 
