@@ -10,7 +10,7 @@ Adding a new slideshow image
 - Search for a div labeled <div class="gallery">. This is the element that houses your gallery section. The code is written to be nested and indented, so look down and inward on the code until you see <div class="container"> 3 lines below. 
 - "gallery" houses the gallery, but "container" houses the actual slideshow and its contents.
 
-3. Keep looking within <div class="gallery">, there should be a <div> that looks like this
+3. Keep looking within `<div class="gallery">`, there should be a <div> that looks like this
 
 <div style="display: inline-block;">
 	<a title='' class="lb_test">
