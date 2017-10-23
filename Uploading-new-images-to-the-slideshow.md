@@ -20,7 +20,7 @@
 		</p>	
 	</div>
 
-- This is the first slideshow image in your gallery (the one of you holding a wine glass. Notice the <span> tags have no details within which is why your first photo has no text under it. If you look at the next item below, it is coded the same way but with some small changes that reference the painting's details
+- This is the first slideshow image in your gallery (the one of you holding a wine glass. Notice the `<span>` tags have no details within which is why your first photo has no text under it. If you look at the next item below, it is coded the same way but with some small changes that reference the painting's details
 
 	<div>
 		<a title='' class="lb_test">
@@ -72,7 +72,8 @@ Example:
 # 6. Pasting the code back into your [index.html file](https://github.com/jamescmcroberts/maryluke/blob/master/index.html). [Screenshot](https://github.com/jamescmcroberts/maryluke/blob/master/images/Tutorial1.png)
 - Now that you have the updated image `<div>` ready with the new file referenced and details, we can add it back into the html file. Click on the Pencil icon on the top-right of the code or click [HERE](https://github.com/jamescmcroberts/maryluke/edit/master/index.html)
 - Go back to the spot where your gallery exists in the index.html codebase
-- Notice that each slideshow item is stacked. Depending on your preference, you'll be placing the image either after the first image or randomly in between two other images. Its your call, but the blank one should always be first.
+- Notice that each slideshow item is stacked. Depending on your preference, you'll be placing the image either after the first image or randomly in between two other images. Its your call, but the blank one should always be first
+
 
 	<div style="display: inline-block;">
 		<a title='' class="lb_test">
