@@ -134,7 +134,7 @@ Example:
 - Check "Commit directly to the master branch"
 - Click "Commit changes"
 
-[https://github.com/jamescmcroberts/maryluke/blob/master/images/Tutorial4.png](All Set!) The changes will be made live on your site in less than a minute, so just refresh the page and it will be reflected shortly. See my example at <http://maryluke.com/example.html>. If you want to practice, make changes to the /example.html file instead of the index.html file
+[Screenshot](https://github.com/jamescmcroberts/maryluke/blob/master/images/Tutorial4.png). All Set!.The changes will be made live on your site in less than a minute, so just refresh the page and it will be reflected shortly. See my example at <http://maryluke.com/example.html>. If you want to practice, make changes to the /example.html file instead of the index.html file
 
 
 
