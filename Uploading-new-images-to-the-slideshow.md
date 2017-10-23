@@ -71,7 +71,7 @@ Example:
     `</p>`
 `</div>`
 
-6. Pasting the code back into your [index.html file](https://github.com/jamescmcroberts/maryluke/blob/master/index.html). ![https://github.com/jamescmcroberts/maryluke/blob/master/images/Tutorial1.png](Code Screenshot)
+6. Pasting the code back into your [index.html file](https://github.com/jamescmcroberts/maryluke/blob/master/index.html). [Screenshot](https://github.com/jamescmcroberts/maryluke/blob/master/images/Tutorial1.png)
 - Now that you have the updated image <div> ready with the new file referenced and details, we can add it back into the html file. Click on the Pencil icon on the top-right of the code or click [HERE](https://github.com/jamescmcroberts/maryluke/edit/master/index.html)
 - Go back to the spot where your gallery exists in the index.html codebase
 - Notice that each slideshow item is stacked. Depending on your preference, you'll be placing the image either after the first image or randomly in between two other images. Its your call, but the blank one should always be first.
@@ -136,7 +136,7 @@ Example:
 - Check "Commit directly to the master branch"
 - Click "Commit changes"
 
-[Screenshot](https://github.com/jamescmcroberts/maryluke/blob/master/images/Tutorial4.png). All Set!.The changes will be made live on your site in less than a minute, so just refresh the page and it will be reflected shortly. See my example at <http://maryluke.com/example.html>. If you want to practice, make changes to the /example.html file instead of the index.html file
+Screenshot](https://github.com/jamescmcroberts/maryluke/blob/master/images/Tutorial4.png). All Set!.The changes will be made live on your site in less than a minute, so just refresh the page and it will be reflected shortly. See my example at <http://maryluke.com/example.html>. If you want to practice, make changes to the /example.html file instead of the index.html file
 
 
 
