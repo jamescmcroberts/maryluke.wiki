@@ -9,16 +9,16 @@
 
 # 3. Keep looking within `<div class="gallery">`, there should be a `<div>` that looks like this
 
-{preformat}<div style="display: inline-block;">`
- `<a title='' class="lb_test">`
-    `<img src="images/gallery/ME_unttld_2_copy.jpg"></img>`
-  `</a>`
-    `<p>`
-      `<span> </span>`
-      `<span> </span>`
-      `<span> </span>`
-    </p>	
-</div>{preformat}
+	<div style="display: inline-block;">`
+		<a title='' class="lb_test">
+			<img src="images/gallery/ME_unttld_2_copy.jpg"></img>
+		</a>
+		<p>
+			<span> </span>
+			<span> </span>
+			<span> </span>
+		</p>	
+</div>
 
 - This is the first slideshow image in your gallery (the one of you holding a wine glass. Notice the <span> tags have no details within which is why your first photo has no text under it. If you look at the next item below, it is coded the same way but with some small changes that reference the painting's details
 
