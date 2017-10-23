@@ -1,1 +1,1 @@
-Hello, here you can find wiki notes for Mary's site
+Hello, here you can find wiki notes for Mary's site. Check the Pages sidebar to the right for links to relevant information
