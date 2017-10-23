@@ -5,4 +5,4 @@ Both sections include an /example.html file. If you feel comfortable, I can make
 Whenever making changes to files, its best to preview the changes first. Then you can see if there are any layout issues, missing brackets, unclosed tags, etc.
 
 Let me know what you think!
-- James
+-James
