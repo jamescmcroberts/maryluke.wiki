@@ -20,7 +20,7 @@
 		</p>	
 	</div>
 
-- This is the first slideshow image in your gallery (the one of you holding a wine glass. Notice the `<span>` tags have no details within which is why your first photo has no text under it. If you look at the next item below, it is coded the same way but with some small changes that reference the painting's details
+-This is the first slideshow image in your gallery (the one of you holding a wine glass. Notice the `<span>` tags have no details within which is why your first photo has no text under it. If you look at the next item below, it is coded the same way but with some small changes that reference the painting's details
 
 	<div>
 		<a title='' class="lb_test">
