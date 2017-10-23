@@ -23,7 +23,7 @@
 
 2. Enter the text changes for the sections you prefer 
 - Its easiest to just copy and paste, but make sure that the text you change REMAINS between a open-faced `<p>` and a close-faced `</p>` tag, or the page will break. These changes will be seen on a code level whenever you make a change, so it can be reverted if an issues occurs. This is required for any elements
-- Ex: `<div>Divs be Divvin'</div>
+- Ex: `<div>Divs be Divvin</div>`
 - Ex: `<img src="test.html"></img>`
 - Ex: `<p>This is a paragraph block of text</p>`
 - Ex: `<a href=http://maryluke.com/example.html>Mary Luke Test Page</a>`
