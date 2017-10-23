@@ -54,7 +54,7 @@ Adding a new slideshow image
 </div>
 
 5. Filling the template. This section is not case-sensitive as the page forces all text into capital letters.
-- In {{<img src="images/gallery/title_of_your_image.jpg"></img>}} replace "title_of_your_image.jpg" with the file you recently added to the /gallery/ folder in step 2. *THIS IS CASE-SENSITIVE SINCE IT REFERENCES A FILE DIRECTLY. YOUR IMAGE WON'T DISPLAY IF ITS NOT 100% ACCURATE*
+- In <img src="images/gallery/title_of_your_image.jpg"></img> replace "title_of_your_image.jpg" with the file you recently added to the /gallery/ folder in step 2. *THIS IS CASE-SENSITIVE SINCE IT REFERENCES A FILE DIRECTLY. YOUR IMAGE WON'T DISPLAY IF ITS NOT 100% ACCURATE*
 - 1st <span>: Fill in "Painting Title", "YEAR", "Height", and "Width" fields
 - 2nd <span>: Enter the medium
 - 3rd <span>: Add a creditor if needed
@@ -97,7 +97,7 @@ Example:
 		</p>
 </div>
 
-- After the {{</div>}} in this element ^^^^^, click Enter to start a new line. Then paste your new image's code in below. It should turn out like this:
+- After the </div> in this element ^^^^^, click Enter to start a new line. Then paste your new image's code in below. It should turn out like this:
 <div style="display: inline-block;">
 	<a title='' class="lb_test">
 		<img src="images/gallery/ME_unttld_2_copy.jpg"></img>
@@ -128,6 +128,7 @@ Example:
 			<span> </span>
 		</p>
 </div>
+
 
 7. Commit the changes to the index.html file. [Screenshot](https://github.com/jamescmcroberts/maryluke/blob/master/images/Tutorial3.png)
 - Now that the newly added image exists in the code, we just have to save the changes. Add a title and description to your changes (Ex: Added a new photo, "kittehs", to examle.html file
