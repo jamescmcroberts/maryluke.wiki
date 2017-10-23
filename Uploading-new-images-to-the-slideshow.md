@@ -129,7 +129,7 @@ Example:
 		</p>
 </div>
 
-7. Commit the changes to the index.html file. [https://github.com/jamescmcroberts/maryluke/blob/master/images/Tutorial3.png](Screenshot)
+7. Commit the changes to the index.html file. [Screenshot](https://github.com/jamescmcroberts/maryluke/blob/master/images/Tutorial3.png)
 - Now that the newly added image exists in the code, we just have to save the changes. Add a title and description to your changes (Ex: Added a new photo, "kittehs", to examle.html file
 - Check "Commit directly to the master branch"
 - Click "Commit changes"
