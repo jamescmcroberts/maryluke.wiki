@@ -74,7 +74,6 @@ Example:
 - Go back to the spot where your gallery exists in the index.html codebase
 - Notice that each slideshow item is stacked. Depending on your preference, you'll be placing the image either after the first image or randomly in between two other images. Its your call, but the blank one should always be first.
 
-
 	<div style="display: inline-block;">
 		<a title='' class="lb_test">
 			<img src="images/gallery/ME_unttld_2_copy.jpg"></img>
@@ -85,6 +84,7 @@ Example:
 			<span> </span>
 		</p>
 	</div>
+
 	<div>
 		<a title='' class="lb_test">	
 			<img src="images/gallery/PTG_2017_SelfDestructionTrip.jpg"></img>
