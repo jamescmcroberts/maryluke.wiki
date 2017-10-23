@@ -1,1 +1,1 @@
-Welcome to the maryluke wiki!
+Hello, here you can find wiki notes for Mary's site
