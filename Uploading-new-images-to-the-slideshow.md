@@ -3,7 +3,7 @@
 - Drag the file into the folder on GitHub, it will then be uploaded. Once complete, we must then reference the file in your [index.html file](https://github.com/jamescmcroberts/maryluke/blob/master/index.html)
 
 # 2. Go to the [index.html file](https://github.com/jamescmcroberts/maryluke/blob/master/index.html) and add an element to the HTML that references the new image. You can Control+F for `<div class="gallery">` but I've explained how to find it by looking as well.
-- Scroll down the page and look for a line starting with `<!--BEGIN GALLERY SECTION-->`. I use these labels to break up each section of code i'm writing. Content written inbetween `<!--these symbols-->` will get commented out.
+- Scroll down the page and look for a line starting with `<!--BEGIN GALLERY SECTION-->`. I use these labels to break up each section of code i'm writing. Content written within `<!--these symbols-->` directly will get commented out, but all other lines will remain visible.
 - Search for a div labeled `<div class="gallery">`. This is the element that houses your gallery section. The code is written to be nested and indented, so look down and inward on the code until you see `<div class="container">` 3 lines below. 
 - "gallery" houses the gallery, but "container" houses the actual slideshow and its contents.
 
