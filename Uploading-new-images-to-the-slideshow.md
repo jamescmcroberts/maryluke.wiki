@@ -60,74 +60,75 @@ Adding a new slideshow image
 - 3rd `<span>`: Add a creditor if needed
 
 Example:
-<div>
-	<a title='' class="lb_test">
-		<img src="images/gallery/githubtest.jpg"></img>
-	</a>
-		<p>
-			<span>GitHub Test,</span>(YEAR) 20" x 30"
-			<span>Text on HTML</span>
-			<span>CC. James</span>
-		</p>
-</div>
+`<div>`
+  `<a title='' class="lb_test">`
+    `<img src="images/gallery/githubtest.jpg"></img>`
+  `</a>`
+    `<p>`
+      `<span>GitHub Test,</span>(YEAR) 20" x 30"`
+      `<span>Text on HTML</span>`
+      `<span>CC. James</span>`
+    `</p>`
+`</div>`
 
 6. Pasting the code back into your [index.html file](https://github.com/jamescmcroberts/maryluke/blob/master/index.html). ![https://github.com/jamescmcroberts/maryluke/blob/master/images/Tutorial1.png](Code Screenshot)
 - Now that you have the updated image <div> ready with the new file referenced and details, we can add it back into the html file. Click on the Pencil icon on the top-right of the code or click [HERE](https://github.com/jamescmcroberts/maryluke/edit/master/index.html)
 - Go back to the spot where your gallery exists in the index.html codebase
 - Notice that each slideshow item is stacked. Depending on your preference, you'll be placing the image either after the first image or randomly in between two other images. Its your call, but the blank one should always be first.
 
-<div style="display: inline-block;">
-	<a title='' class="lb_test">
-		<img src="images/gallery/ME_unttld_2_copy.jpg"></img>
-	</a>
-		<p>
-			<span> </span>
-			<span> </span>
-			<span> </span>
-		</p>
-</div>
-<div>
-	<a title='' class="lb_test">
-		<img src="images/gallery/PTG_2017_SelfDestructionTrip.jpg"></img>
-	</a>
-		<p>
-			<span>Self Destruction,</span>(2017) 60" x 90"
-			<span>Mixed media on Canvas</span>
-			<span> </span>
-		</p>
-</div>
+`<div style="display: inline-block;">`
+  `<a title='' class="lb_test">`
+    `<img src="images/gallery/ME_unttld_2_copy.jpg"></img>`
+  `</a>`
+    `<p>`
+      `<span> </span>`
+      `<span> </span>`
+      `<span> </span>`
+    `</p>`
+`</div>`
 
-- After the </div> in this element ^^^^^, click Enter to start a new line. Then paste your new image's code in below. It should turn out like this:
-<div style="display: inline-block;">
-	<a title='' class="lb_test">
-		<img src="images/gallery/ME_unttld_2_copy.jpg"></img>
-	</a>
-		<p>
-			<span> </span>
-			<span> </span>
-			<span> </span>
-		</p>
-</div>
-<div>
-	<a title='' class="lb_test">
-		<img src="images/gallery/githubtest.jpg"></img>
-	</a>
-		<p>
-			<span>GitHub Test,</span>(YEAR) 20" x 30"
-			<span>Text on HTML</span>
-			<span>CC. James</span>
-		</p>
-</div>
-<div>
-	<a title='' class="lb_test">
-		<img src="images/gallery/PTG_2017_SelfDestructionTrip.jpg"></img>
-	</a>
-		<p>
-			<span>Self Destruction,</span>(2017) 60" x 90"
-			<span>Mixed media on Canvas</span>
-			<span> </span>
-		</p>
-</div>
+`<div>`
+  `<a title='' class="lb_test">`
+    `<img src="images/gallery/PTG_2017_SelfDestructionTrip.jpg"></img>`
+  `</a>`
+    `<p>`
+      `<span>Self Destruction,</span>(2017) 60" x 90"`
+      `<span>Mixed media on Canvas</span>`
+      `<span> </span>`
+    `</p>`
+`</div>`
+
+- After the `</div>` in this element ^^^^^, click Enter to start a new line. Then paste your new image's code in below. It should turn out like this:
+`<div style="display: inline-block;">`
+  `<a title='' class="lb_test">`
+    `<img src="images/gallery/ME_unttld_2_copy.jpg"></img>`
+  `</a>`
+    `<p>`
+      `<span> </span>`
+      `<span> </span>`
+      `<span> </span>`
+    `</p>`
+`</div>`
+`<div>`
+  `<a title='' class="lb_test">`
+    `<img src="images/gallery/githubtest.jpg"></img>`
+  `</a>`
+    `<p>`
+      `<span>GitHub Test,</span>(YEAR) 20" x 30"`
+      `<span>Text on HTML</span>`
+      `<span>CC. James</span>`
+    `</p>`
+`</div>`
+`<div>`
+  `<a title='' class="lb_test">`
+    `<img src="images/gallery/PTG_2017_SelfDestructionTrip.jpg"></img>`
+  `</a>`
+    `<p>`
+      `<span>Self Destruction,</span>(2017) 60" x 90"`
+      `<span>Mixed media on Canvas</span>`
+      `<span> </span>`
+    `</p>`
+`</div>`
 
 
 7. Commit the changes to the index.html file. [Screenshot](https://github.com/jamescmcroberts/maryluke/blob/master/images/Tutorial3.png)
