@@ -1,7 +1,7 @@
 # 1. Go edit the [index.html file](https://github.com/jamescmcroberts/maryluke/edit/master/index.html)
 - Once you've selected the link above to start editing the file, we must then look for the element that actually houses your bio/artist statement
 - Look for `<!--BEGIN CONTACT SECTION--> and look in the nested elements below
-- You should see a `<div class="bio">` element with a `<p>` tag, an `<img>`, an <h2> tag, and another <p> tag. It should look something like this:
+- You should see a `<div class="bio">` element with a `<p>` tag, an `<img>`, an `<h2>` tag, and another <p> tag. It should look something like this:
 
 ***
 
