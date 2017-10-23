@@ -12,7 +12,7 @@ Adding a new slideshow image
 
 3. Keep looking within `<div class="gallery">`, there should be a <div> that looks like this
 
-`<div style="display: inline-block;">
+<div style="display: inline-block;">
 	<a title='' class="lb_test">
 		<img src="images/gallery/ME_unttld_2_copy.jpg"></img>
 	</a>
@@ -21,11 +21,11 @@ Adding a new slideshow image
 					<span> </span>
 					<span> </span>
 				</p>	
-</div>`
+</div>
 
 - This is the first slideshow image in your gallery (the one of you holding a wine glass. Notice the <span> tags have no details within which is why your first photo has no text under it. If you look at the next item below, it is coded the same way but with some small changes that reference the painting's details
 
-`<div>
+<div>
 	<a title='' class="lb_test">
 		<img src="images/gallery/PTG_2017_SelfDestructionTrip.jpg"></img>
 	</a>
@@ -34,7 +34,7 @@ Adding a new slideshow image
 			<span>Mixed media on Canvas</span>
 			<span> </span>
 		</p>
-</div>`
+</div>
 
 - The <img> tag's "src" file references the image
 - The 1st <span> is the title/year/dimensions
