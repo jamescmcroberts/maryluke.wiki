@@ -1,7 +1,7 @@
 # 1. Go edit the [index.html file](https://github.com/jamescmcroberts/maryluke/edit/master/index.html)
 - Once you've selected the link above to start editing the file, we must then look for the element that actually houses your bio/artist statement
 - Look for `<!--BEGIN CONTACT SECTION--> and look in the nested elements below
-- You should see a `<div class="bio">` element with a `<p>` tag, an `<img>`, an `<h2>` tag, and another <p> tag. It should look something like this:
+- You should see a `<div class="bio">` element with a `<p>` tag, an `<img>`, an `<h2>` tag, and another `<p>` tag. It should look something like this:
 
 ***
 
@@ -22,6 +22,10 @@
 -- 2nd `<p>: Artist Statement
 
 2. Enter the text changes for the sections you prefer 
-- Its easiest to just copy and paste, but make sure that the text you change REMAINS between a open-faced `<p>` and a close-faced `</p>` tag, or the page will break. These changes will be seen on a code level whenever you make a change, so it can be reverted if an issues occurs.
+- Its easiest to just copy and paste, but make sure that the text you change REMAINS between a open-faced `<p>` and a close-faced `</p>` tag, or the page will break. These changes will be seen on a code level whenever you make a change, so it can be reverted if an issues occurs. This is required for any elements
+- Ex: `<div>Divs be Divvin'</div>
+- Ex: `<img src="test.html"></img>`
+- Ex: `<p>This is a paragraph block of text</p>`
+- Ex: `<a href=http://maryluke.com/example.html>Mary Luke Test Page</a>`
 
 See <http://maryluke.com/example.html> and click "Artist Statement" for the example I've made. You can test with that example.html file until you feel comfortable changing the index.html file. 
