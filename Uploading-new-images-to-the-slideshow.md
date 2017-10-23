@@ -72,7 +72,9 @@ Example:
 # 6. Pasting the code back into your [index.html file](https://github.com/jamescmcroberts/maryluke/blob/master/index.html). [Screenshot](https://github.com/jamescmcroberts/maryluke/blob/master/images/Tutorial1.png)
 - Now that you have the updated image `<div>` ready with the new file referenced and details, we can add it back into the html file. Click on the Pencil icon on the top-right of the code or click [HERE](https://github.com/jamescmcroberts/maryluke/edit/master/index.html)
 - Go back to the spot where your gallery exists in the index.html codebase
-- Notice that each slideshow item is stacked. Depending on your preference, you'll be placing the image either after the first image or randomly in between two other images. Its your call, but the blank one should always be first
+- Notice that each slideshow item is stacked. Depending on your preference, you'll be placing the image either after the first image or randomly in between two other images. Its your call, but the blank one should always be first.
+
+
 	<div style="display: inline-block;">
 		<a title='' class="lb_test">
 			<img src="images/gallery/ME_unttld_2_copy.jpg"></img>
@@ -95,6 +97,7 @@ Example:
 	</div>
 
 - After the `</div>` in this element ^^^^^, click Enter to start a new line. Then paste your new image's code in below. It should turn out like this:
+
 
 	<div style="display: inline-block;">
 		<a title='' class="lb_test">
