@@ -57,6 +57,7 @@
 - 3rd `<span>`: Add a creditor if needed
 
 Example:
+
 	<div>
 		<a title='' class="lb_test">
 			<img src="images/gallery/githubtest.jpg"></img>
