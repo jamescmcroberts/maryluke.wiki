@@ -6,13 +6,13 @@ Adding a new slideshow image
 - Drag the file into the folder on GitHub, it will then be uploaded. Once complete, we must then reference the file in your [index.html file](https://github.com/jamescmcroberts/maryluke/blob/master/index.html)
 
 2. Go to the [index.html file](https://github.com/jamescmcroberts/maryluke/blob/master/index.html) and add an element to the HTML that references the new image. You can Control+F for "<div class="gallery">" but I've explained how to find it by looking as well.
-- Scroll down the page and look for a line starting with <!--BEGIN GALLERY SECTION-->. I use these labels to break up each section of code i'm writing. Content written inbetween <!--these symbols--> will get commented out.
+- Scroll down the page and look for a line starting with `<!--BEGIN GALLERY SECTION-->`. I use these labels to break up each section of code i'm writing. Content written inbetween `<!--these symbols-->` will get commented out.
 - Search for a div labeled <div class="gallery">. This is the element that houses your gallery section. The code is written to be nested and indented, so look down and inward on the code until you see <div class="container"> 3 lines below. 
 - "gallery" houses the gallery, but "container" houses the actual slideshow and its contents.
 
 3. Keep looking within `<div class="gallery">`, there should be a <div> that looks like this
 
-<div style="display: inline-block;">
+`<div style="display: inline-block;">
 	<a title='' class="lb_test">
 		<img src="images/gallery/ME_unttld_2_copy.jpg"></img>
 	</a>
@@ -21,11 +21,11 @@ Adding a new slideshow image
 					<span> </span>
 					<span> </span>
 				</p>	
-</div>
+</div>`
 
 - This is the first slideshow image in your gallery (the one of you holding a wine glass. Notice the <span> tags have no details within which is why your first photo has no text under it. If you look at the next item below, it is coded the same way but with some small changes that reference the painting's details
 
-<div>
+`<div>
 	<a title='' class="lb_test">
 		<img src="images/gallery/PTG_2017_SelfDestructionTrip.jpg"></img>
 	</a>
@@ -34,7 +34,7 @@ Adding a new slideshow image
 			<span>Mixed media on Canvas</span>
 			<span> </span>
 		</p>
-</div>
+</div>`
 
 - The <img> tag's "src" file references the image
 - The 1st <span> is the title/year/dimensions
