@@ -95,7 +95,7 @@ Example:
 		</p>
 	</div>
 
-- After the `</div>` in this element ^^^^^, click Enter to start a new line. Then paste your new image's code in below. It should turn out like this:
+- After the `</div>` in this element ^^^^^, click Enter to start a new line. Then paste your new image's code in below. It should turn out like this
 
 	<div style="display: inline-block;">
 		<a title='' class="lb_test">
