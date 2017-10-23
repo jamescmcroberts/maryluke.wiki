@@ -1,16 +1,13 @@
-# Notes
-
-Adding a new slideshow image 
-1. First, upload the image to GitHub [Screenshot](https://github.com/jamescmcroberts/maryluke/blob/master/images/Tutorial2.png)
+# 1. First, upload the image to GitHub [Screenshot](https://github.com/jamescmcroberts/maryluke/blob/master/images/Tutorial2.png)
 - Go to the [Gallery Folder](https://github.com/jamescmcroberts/maryluke/tree/master/images/gallery) of the repository
 - Drag the file into the folder on GitHub, it will then be uploaded. Once complete, we must then reference the file in your [index.html file](https://github.com/jamescmcroberts/maryluke/blob/master/index.html)
 
-2. Go to the [index.html file](https://github.com/jamescmcroberts/maryluke/blob/master/index.html) and add an element to the HTML that references the new image. You can Control+F for `<div class="gallery">` but I've explained how to find it by looking as well.
+# 2. Go to the [index.html file](https://github.com/jamescmcroberts/maryluke/blob/master/index.html) and add an element to the HTML that references the new image. You can Control+F for `<div class="gallery">` but I've explained how to find it by looking as well.
 - Scroll down the page and look for a line starting with `<!--BEGIN GALLERY SECTION-->`. I use these labels to break up each section of code i'm writing. Content written inbetween `<!--these symbols-->` will get commented out.
 - Search for a div labeled `<div class="gallery">`. This is the element that houses your gallery section. The code is written to be nested and indented, so look down and inward on the code until you see `<div class="container">` 3 lines below. 
 - "gallery" houses the gallery, but "container" houses the actual slideshow and its contents.
 
-3. Keep looking within `<div class="gallery">`, there should be a `<div>` that looks like this
+# 3. Keep looking within `<div class="gallery">`, there should be a `<div>` that looks like this
 
 `<div style="display: inline-block;">`
   `<a title='' class="lb_test">`
@@ -41,7 +38,7 @@ Adding a new slideshow image
 - The 2nd `<span>` is the medium
 - The 3rd `<span>` is the CC field (we used this for photos Jake takes)
 
-4. Copy this code and use it as the template. We're going to paste this right into the HTML after your first slideshow image
+# 4. Copy this code and use it as the template. We're going to paste this right into the HTML after your first slideshow image
 `<div>`
   `<a title='' class="lb_test">`
     `<img src="images/gallery/title_of_your_image.jpg"></img>`
@@ -53,7 +50,7 @@ Adding a new slideshow image
     `</p>`
 `</div>`
 
-5. Filling the template. This section is not case-sensitive as the page forces all text into capital letters.
+# 5. Filling the template. This section is not case-sensitive as the page forces all text into capital letters.
 - In `<img src="images/gallery/title_of_your_image.jpg"></img> replace "title_of_your_image.jpg"` with the file you recently added to the /gallery/ folder in step 2. *THIS IS CASE-SENSITIVE SINCE IT REFERENCES A FILE DIRECTLY. YOUR IMAGE WON'T DISPLAY IF ITS NOT 100% ACCURATE*
 - 1st `<span>`: Fill in "Painting Title", "YEAR", "Height", and "Width" fields
 - 2nd `<span>`: Enter the medium
@@ -71,7 +68,7 @@ Example:
     `</p>`
 `</div>`
 
-6. Pasting the code back into your [index.html file](https://github.com/jamescmcroberts/maryluke/blob/master/index.html). [Screenshot](https://github.com/jamescmcroberts/maryluke/blob/master/images/Tutorial1.png)
+# 6. Pasting the code back into your [index.html file](https://github.com/jamescmcroberts/maryluke/blob/master/index.html). [Screenshot](https://github.com/jamescmcroberts/maryluke/blob/master/images/Tutorial1.png)
 - Now that you have the updated image <div> ready with the new file referenced and details, we can add it back into the html file. Click on the Pencil icon on the top-right of the code or click [HERE](https://github.com/jamescmcroberts/maryluke/edit/master/index.html)
 - Go back to the spot where your gallery exists in the index.html codebase
 - Notice that each slideshow item is stacked. Depending on your preference, you'll be placing the image either after the first image or randomly in between two other images. Its your call, but the blank one should always be first.
@@ -131,7 +128,7 @@ Example:
 `</div>`
 
 
-7. Commit the changes to the index.html file. [Screenshot](https://github.com/jamescmcroberts/maryluke/blob/master/images/Tutorial3.png)
+# 7. Commit the changes to the index.html file. [Screenshot](https://github.com/jamescmcroberts/maryluke/blob/master/images/Tutorial3.png)
 - Now that the newly added image exists in the code, we just have to save the changes. Add a title and description to your changes (Ex: Added a new photo, "kittehs", to examle.html file
 - Check "Commit directly to the master branch"
 - Click "Commit changes"
