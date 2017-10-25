@@ -55,10 +55,10 @@
 			<input type="email" name="Email" id="Email" required placeholder="Enter a valid email address"/>
 		<label for="Message">Message:</label>
 			<textarea name="Message" rows="20" cols="20" id="Message" required placeholder="Enter a message"></textarea>
-		<label for="Preference">Preferred Contact Method:</label>
-			<input type="radio" value="Phone" name="Preference" defaultChecked={true}>Phone</input>
-			<input type="radio" value="Email" name="Preference" >Email</input>		
-			<input type="submit" name="submit" value="Submit" class="submit-button" />
+		<label for="Preference">Preferred Contact Method:</label>	
+			<input type="radio" value="Phone" id="Phone" name="Preference">Phone</input> 
+			<input type="radio" value="Email" id="Email" name="Preference">Email</input>	
+		<input type="submit" name="submit" value="Submit" class="submit-button" />
 	</form>	
 
 5. Once the fields have all been added, fill the `Edit Message` and click Save Page
