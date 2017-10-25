@@ -42,24 +42,24 @@
 ***
 	<form action="http://formspree.io/mcluke1202@gmail.com" method="POST">
 		<label for="Name">Name:</label>
-			<input type="text" name="Name" id="Name" required placeholder="Enter a name"/>
+			<input type="text" name="Name" id="Name" required placeholder="Enter a name">
 		<label for="Phone">Phone #:</label>
-			<input type="tel" name="Phone" id="Phone" placeholder="Enter a phone number:" />
+			<input type="tel" name="Phone" id="Phone" placeholder="Enter a phone number:">
 		<label for="Occupation">Occupation:</label>
-			<input type="checkbox" name="Occupation" value="Tech">Tech</input>
-			<input type="checkbox" name="Occupation" value="Art" checked>Art</input>
-			<input type="checkbox" name="Occupation" value="Other" />Other</input>
+			<label id="special-input"><input type="checkbox" name="Occupation" value="Tech">Tech</label>
+			<label id="special-input"><input type="checkbox" name="Occupation" value="Art" checked>Art</label>
+			<label id="special-input"><input type="checkbox" name="Occupation" value="Other" >Other</label>
 		<label for="City">City:</label>
-			<input type="text" name="City" id="City" required placeholder="Enter a city"/>
+			<input type="text" name="City" id="City" required placeholder="Enter a city">
 		<label for="Email">Email:</label>
 			<input type="email" name="Email" id="Email" required placeholder="Enter a valid email address"/>
 		<label for="Message">Message:</label>
 			<textarea name="Message" rows="20" cols="20" id="Message" required placeholder="Enter a message"></textarea>
 		<label for="Preference">Preferred Contact Method:</label>	
-			<input type="radio" value="Phone" id="Phone" name="Preference">Phone</input> 
-			<input type="radio" value="Email" id="Email" name="Preference">Email</input>	
-		<input type="submit" name="submit" value="Submit" class="submit-button" />
-	</form>	
+			<label id="special-input"><input type="radio" value="Phone" id="Phone" name="Preference">Phone</label>
+			<label id="special-input"><input type="radio" value="Email" id="Email" name="Preference">Email</label>	
+			<input type="submit" name="submit" value="Submit" class="submit-button" />
+	</form>		
 
 5. Once the fields have all been added, fill the `Edit Message` and click Save Page
 - All set! You should see the changes reflected within minutes on your site. Go to <http://www.maryluke.com/example.html> to see the one from step #4
